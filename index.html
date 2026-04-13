@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIoX: Lab-Scale Research & Innovation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* CORE DESIGN PRINCIPLES */
+        * { box-sizing: border-box; }
+        body { background-color: #0f172a; display: grid; gap: 40px; grid-template-columns: 1fr; margin: 0; padding: 40px 0; place-items: center; font-family: 'Inter', sans-serif; }
+        
+        .slide-container {
+            width: 1280px; height: 720px; background-color: #ffffff; overflow: hidden; position: relative;
+            display: flex; flex-direction: column; padding: 60px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-radius: 4px;
+        }
+
+        /* BACKGROUNDS */
+        .bg-accent { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: white; }
+        .abstract-shapes::before {
+            content: ""; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px;
+            background: rgba(16, 185, 129, 0.1); border-radius: 50%; filter: blur(80px); z-index: 0;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; margin: 0; color: #1e293b; }
+        .bg-accent h1, .bg-accent h2, .bg-accent h3 { color: #f8fafc; }
+        h1 { font-size: 70px; font-weight: 700; line-height: 1.1; margin-bottom: 20px; }
+        .slide-title { font-size: 36px; font-weight: 700; border-left: 8px solid #10b981; padding-left: 20px; margin-bottom: 40px; }
+        p { font-size: 18px; line-height: 1.6; color: #475569; }
+        .bg-accent p { color: #cbd5e1; }
+
+        /* LAYOUT COMPONENTS */
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; position: relative; z-index: 1; }
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; width: 100%; align-items: center; }
+        .tiled-content { display: flex; gap: 30px; width: 100%; }
+        .tile { flex: 1; background: #f8fafc; padding: 30px; border-radius: 12px; border-top: 4px solid #10b981; transition: transform 0.3s; }
+        .tile h3 { font-size: 22px; margin-bottom: 12px; color: #0f172a; }
+        .icon { font-size: 32px; color: #10b981; margin-bottom: 15px; }
+
+        /* TABLES */
+        .table-layout table { width: 100%; border-collapse: collapse; }
+        .table-layout th { background: #1e293b; color: white; padding: 15px; text-align: left; font-size: 16px; }
+        .table-layout td { padding: 15px; border-bottom: 1px solid #e2e8f0; font-size: 16px; color: #334155; }
+        
+        /* TIMELINE */
+        .roadmap-container { position: relative; display: flex; flex-direction: column; gap: 20px; }
+        .roadmap-phase { background: #f8fafc; padding: 20px; border-radius: 12px; border-left: 6px solid #10b981; display: flex; align-items: center; gap: 20px; }
+        .roadmap-phase h3 { font-size: 18px; color: #10b981; min-width: 150px; }
+        .roadmap-phase p { font-size: 15px; margin: 0; }
+
+        /* QUOTE */
+        .quote-box { text-align: center; padding: 40px; }
+        blockquote { font-size: 40px; font-weight: 300; font-style: italic; color: #0f172a; margin-bottom: 30px; }
+        cite { font-size: 20px; color: #10b981; font-weight: 600; font-style: normal; }
+    </style>
+</head>
+<body>
+
+<div class="slide-container bg-accent abstract-shapes" id="slide1">
+    <div class="content-area" style="text-align: center;">
+        <img src="1.jpg" alt="Logo" style="width: 150px; margin: 0 auto 30px auto; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+        <h1 style="color: #10b981;">AIoX Lab Initiative</h1>
+        <h2 style="font-size: 32px; font-weight: 300; letter-spacing: 3px; color: white;">PROYEK RISET & INOVASI MAHASISWA</h2>
+        <div style="width: 80px; height: 4px; background: #10b981; margin: 30px auto;"></div>
+        <p style="font-size: 22px; color: #f8fafc;">Fokus: Prestasi Lomba, HKI, & Publikasi Sinta</p>
+        <p style="margin-top: 50px; font-size: 16px; color: #94a3b8;">ICT Lab ITENAS | Program Akselerasi Kompetensi 2024-2026</p>
+    </div>
+</div>
+
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">Fokus Kegiatan Mahasiswa</h2>
+    <div class="content-area">
+        <div class="tiled-content">
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-trophy"></i></div>
+                <h3>Kompetisi (Lomba)</h3>
+                <p>Implementasi AIoX untuk partisipasi dalam Gemastik, PKM-KC/RE, dan kompetisi inovasi AI tingkat nasional/internasional.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-file-signature"></i></div>
+                <h3>Kekayaan Intelektual</h3>
+                <p>Pendaftaran Hak Cipta atas <em>source code</em>, modul AI, dan aplikasi hasil riset sebagai bentuk rekognisi karya mahasiswa.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Publikasi Sinta</h3>
+                <p>Transformasi hasil tugas akhir atau riset lab menjadi artikel ilmiah yang diterbitkan di jurnal nasional terakreditasi (Sinta 1-4).</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">Roadmap Operasional Lab (2024-2026)</h2>
+    <div class="content-area">
+        <div class="roadmap-container">
+            <div class="roadmap-phase">
+                <h3>Semester 1-2</h3>
+                <p><strong>Fase Inkubasi:</strong> Pelatihan dasar Multimodal AI, pembentukan tim lomba, dan pengerjaan proyek kecil (mini project) di lab.</p>
+            </div>
+            <div class="roadmap-phase">
+                <h3>Semester 3-4</h3>
+                <p><strong>Fase Kompetisi & HKI:</strong> Partisipasi aktif dalam hibah PKM/Gemastik dan pengajuan HKI dari prototipe yang berhasil dibangun.</p>
+            </div>
+            <div class="roadmap-phase">
+                <h3>Semester 5-6</h3>
+                <p><strong>Fase Publikasi:</strong> Penulisan draft artikel ilmiah berdasarkan hasil proyek dan submit ke jurnal nasional terindeks Sinta.</p>
+            </div>
+            <div class="roadmap-phase" style="border-color: #3b82f6;">
+                <h3>Output Akhir</h3>
+                <p><strong>Kelulusan Berkualitas:</strong> Mahasiswa lulus dengan portofolio kuat (Sertifikat Lomba, Sertifikat HKI, dan Link Publikasi Sinta Berlaku).</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" id="slide-project-2026">
+    <h2 class="slide-title">Project Flagship 2026</h2>
+    <div class="content-area" style="text-align: center; justify-content: flex-start; padding-top: 20px;">
+        <p style="margin-bottom: 30px; font-size: 20px;">Daftar rencana proyek strategis dan inovasi berskala industri.</p>
+        <div style="flex-grow: 1; display: flex; align-items: center; justify-content: center; background: #f8fafc; border-radius: 15px; overflow: hidden; border: 2px solid #e2e8f0; position: relative;">
+            <img src="2.jpg" alt="Project List 2026" style="max-width: 100%; max-height: 100%; object-fit: contain; padding: 20px;">
+        </div>
+        <p style="margin-top: 30px; font-size: 16px; color: #64748b;">*Detail implementasi teknis tersedia pada repositori internal lab.</p>
+    </div>
+</div>
+
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Indikator Capaian Lab (KPI)</h2>
+    <div class="content-area">
+        <div class="table-layout">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Target Per Tahun</th>
+                        <th>Bentuk Luaran</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Prestasi Lomba</strong></td>
+                        <td>Minimal 2 Finalis / Juara</td>
+                        <td>Sertifikat Gemastik / PKM / KMIPN</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HKI (Hak Cipta)</strong></td>
+                        <td>3-5 Pendaftaran</td>
+                        <td>Sertifikat Dirjen KI (Program Komputer)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Jurnal Sinta</strong></td>
+                        <td>2-3 Artikel Terbit</td>
+                        <td>LOA / Link OJS (Sinta 2-4)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Produk Lab</strong></td>
+                        <td>1 Sistem Terintegrasi</td>
+                        <td>Repositori GitHub Lab (AIoX Series)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="margin-top: 30px; font-size: 14px; color: #64748b; font-style: italic;">*Target ini disesuaikan dengan kapasitas tim mahasiswa aktif di ICT Lab ITENAS setiap periodenya.</p>
+    </div>
+</div>
+
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Mekanisme Kolaborasi Mahasiswa</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-users"></i></div>
+                <h3>Peer-to-Peer Mentoring</h3>
+                <p>Mahasiswa tingkat akhir atau asisten lab membimbing mahasiswa baru dalam pengerjaan teknis model AIoX dan penulisan laporan.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-code-branch"></i></div>
+                <h3>Lab-Sprint Session</h3>
+                <p>Sesi mingguan untuk *coding* bersama, diskusi ide lomba, dan *review* draft paper sebelum dikirim ke jurnal.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </div>
+</div>
+
+<div class="slide-container" id="slide-roadmap-2030">
+    <h2 class="slide-title">Visionary Roadmap (2024-2030)</h2>
+    <div class="content-area">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+            <div class="tile" style="border-top-color: #10b981;">
+                <div class="icon"><i class="fa-solid fa-seedling"></i></div>
+                <h3 style="font-size: 18px;">2024-2025</h3>
+                <p style="font-size: 14px;"><strong>Building Foundation:</strong> Inisiasi Lab, pembentukan kurikulum riset internal, dan pencapaian HKI tahap awal.</p>
+            </div>
+            <div class="tile" style="border-top-color: #3b82f6;">
+                <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+                <h3 style="font-size: 18px;">2026-2027</h3>
+                <p style="font-size: 14px;"><strong>National Excellence:</strong> Dominasi kompetisi tingkat nasional dan hilirisasi produk AIoX berskala industri.</p>
+            </div>
+            <div class="tile" style="border-top-color: #f59e0b;">
+                <div class="icon"><i class="fa-solid fa-earth-americas"></i></div>
+                <h3 style="font-size: 18px;">2028-2030</h3>
+                <p style="font-size: 14px;"><strong>Global Innovation:</strong> Ekspansi ke riset internasional dan kolaborasi strategis dengan mitra teknologi global.</p>
+            </div>
+        </div>
+        <div style="margin-top: 40px; position: relative; padding: 20px 0;">
+            <div style="height: 4px; background: #e2e8f0; width: 100%; border-radius: 2px;"></div>
+            <div style="display: flex; justify-content: space-between; margin-top: -12px;">
+                <div style="width: 20px; height: 20px; background: #10b981; border-radius: 50%; border: 4px solid white; box-shadow: 0 0 0 2px #10b981;"></div>
+                <div style="width: 20px; height: 20px; background: #3b82f6; border-radius: 50%; border: 4px solid white; box-shadow: 0 0 0 2px #3b82f6;"></div>
+                <div style="width: 20px; height: 20px; background: #f59e0b; border-radius: 50%; border: 4px solid white; box-shadow: 0 0 0 2px #f59e0b;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" style="background: #f8fafc; text-align: center;">
+    <div class="content-area">
+        <div class="quote-box">
+            <i class="fa-solid fa-graduation-cap" style="font-size: 60px; color: #10b981; margin-bottom: 30px;"></i>
+            <blockquote style="font-weight: 300; color: #475569;">"Kualitas seorang peneliti dimulai dari ketekunan di laboratorium dan keberanian untuk mempublikasikan karya."</blockquote>
+            <cite>Tim AIoX Student Research - ICT Lab ITENAS</cite>
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" style="background: #0f172a; color: white; text-align: center;">
+    <div class="content-area">
+        <h2 style="color: #10b981; font-size: 48px;">Mulai Berkarya di Lab</h2>
+        <p style="color: #cbd5e1; font-size: 20px;">Sinergi Mahasiswa, Riset Terukur, Prestasi Nyata</p>
+        <div style="margin-top: 60px; font-size: 16px; opacity: 0.8;">
+            <p>ICT Lab ITENAS | Program Pengembangan Mahasiswa</p>
+            <p style="color: #10b981; margin-top: 10px;">INTELLIGENCE THROUGH PRACTICE</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
